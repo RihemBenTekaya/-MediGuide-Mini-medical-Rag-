@@ -1,0 +1,43 @@
+# Environment
+.env
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Data - Keep metadata files, ignore large datasets
+data/raw/medquad_raw.json
+data/raw/*.xml
+data/processed/*.pkl
+data/processed/documents.json
+data/processed/documents_cleaned.json
+data/processed/chunks.json
+data/processed/chunks_with_embeddings.json
+data/processed/embeddings.npy
+# Keep small metadata files
+!data/processed/embeddings_metadata.json
+!data/processed/evaluation_set.json
+
+# Models and Vector Store
+*.bin
+*.pt
+chroma_db/
+vector_store/
+
+# Results
+results/*.png
+results/*.json
+results/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
